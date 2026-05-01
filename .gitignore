@@ -1,0 +1,16 @@
+# Cloned upstream repo — managed separately via git pull
+ml-intern/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment
+.env
+
+# uv
+uv.lock
+
+# Egg info
+*.egg-info/

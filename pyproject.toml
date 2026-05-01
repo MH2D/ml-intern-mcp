@@ -1,0 +1,16 @@
+[project]
+name = "ml-intern-mcp"
+version = "0.1.0"
+description = "MCP server exposing HuggingFace ml-intern tools for Claude Code"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=3.2.0",
+    "ml-intern",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+ml-intern = { path = "./ml-intern" }
