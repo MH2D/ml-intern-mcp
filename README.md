@@ -49,9 +49,20 @@ git clone https://github.com/huggingface/ml-intern.git
 
 ### 2. Configure token
 
+Get a HuggingFace access token:
+
+1. Go to [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens)
+2. Click **Create new token**
+3. Select **Write** role (needed for repo uploads, job submission, and gated dataset access — Read works for read-only tools)
+4. Copy the token (starts with `hf_...`)
+
 ```bash
 cp .env.example .env
-# Edit .env and set your HF_TOKEN
+# Edit .env and paste your token
+```
+
+```
+HF_TOKEN=hf_your_token_here
 ```
 
 ### 3. Install dependencies
